@@ -1,23 +1,42 @@
 # GitHub-style Portfolio
 
-A dark, GitHub-inspired portfolio built with Next.js. The profile, projects, posts, and contact form use fictional sample data.
+A dark, GitHub-inspired developer portfolio template built with Next.js, React, and TypeScript. It includes a profile overview, contribution grid, searchable project list, project explorer, writing pages, and an issue-style contact demo.
 
-## Run locally
+## Getting started
 
-Requires Node.js 20.9 or newer and npm.
+Install Node.js 20.9 or newer and npm, then run:
 
 ```sh
+git clone https://github.com/gauravsaxena1997/github-style-portfolio.git
+cd github-style-portfolio
 npm ci
 npm run dev
 ```
 
-Open http://localhost:3001. Run `npm run build` for a production build, then `npm start` to serve it on the same port.
+Open [http://localhost:3001](http://localhost:3001). The template ships with fictional sample content and original illustrations, and it runs without environment variables or API keys.
 
-## Make it yours
+To build and serve the production version locally:
 
-- Edit `src/data.ts` for the profile, sample metrics, projects, services, skills, posts, and contact copy. A project or post slug becomes its local URL.
-- Replace the illustrated avatar and project mockups under `public/` and update their paths in the data file.
-- Update shared color and spacing tokens in `src/theme/styles/theme.css`. Component styles live alongside their components.
-- The contact form previews and simulates submission in the browser. It sends no data and requires no environment variables.
+```sh
+npm run build
+npm start
+```
 
-Original project code and bundled illustrations use the MIT license. This template is independent of GitHub.
+## Customize your portfolio
+
+| What to change | Where to edit |
+| --- | --- |
+| Name, bio, contact copy, services, and skills | [`src/data.ts`](src/data.ts) |
+| Projects and posts | [`src/data.ts`](src/data.ts). Use unique slugs for routes such as `/projects/stockroom` and `/blog/designing-a-retry`. |
+| Avatar and project mockups | [`public/`](public/). Update the corresponding paths in the data file. |
+| Colors, typography, and spacing | [`src/theme/styles/theme.css`](src/theme/styles/theme.css) and the CSS modules alongside each component. |
+
+The contact form previews a message and simulates submission in the browser. Connect your own backend if you want to receive messages.
+
+## Contributing
+
+Open an issue for a bug or suggestion. For a pull request, describe the change and run `npm run build` before submitting.
+
+## License
+
+The original code and bundled illustrations are available under the [MIT License](LICENSE). This project is independent of GitHub.
